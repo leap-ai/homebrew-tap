@@ -31,7 +31,7 @@ brew upgrade leap
 
 ## Links
 
-- [Leap CLI (`leap-ai/cli`)](https://github.com/leap-ai/cli)
-- [Leap TypeScript SDK (`@leap-ai/sdk`)](https://github.com/leap-ai/leap-js)
-- [Leap Agent Skills (Claude Code, Codex, Cursor)](https://github.com/leap-ai/skills)
-- [Leap API documentation](https://www.tryleap.ai/docs?utm_source=github&utm_medium=referral&utm_campaign=homebrew_tap&utm_content=readme_docs) · [MIT License](LICENSE)
+- [Leap CLI (`leap-ai/cli`)](https://github.com/leap-ai/cli) · [Leap CLI docs](https://www.tryleap.ai/docs/cli?utm_source=github&utm_medium=referral&utm_campaign=homebrew_tap&utm_content=readme_docs)
+- [Leap TypeScript SDK (`@leap-ai/sdk`)](https://github.com/leap-ai/leap-js) · [Leap Python SDK (`leap-ai`)](https://github.com/leap-ai/leap-python)
+- [Leap Agent Skills (Claude Code, Codex, Cursor)](https://github.com/leap-ai/skills) · [App Templates (Next.js)](https://github.com/leap-ai/app-templates)
+- [Leap (tryleap.ai)](https://www.tryleap.ai?utm_source=github&utm_medium=referral&utm_campaign=homebrew_tap&utm_content=readme_home) · [Leap API documentation](https://www.tryleap.ai/docs?utm_source=github&utm_medium=referral&utm_campaign=homebrew_tap&utm_content=readme_docs) · [MIT License](LICENSE)
